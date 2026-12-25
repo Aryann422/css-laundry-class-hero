@@ -1,0 +1,124 @@
+html {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.header {
+    display: inline-block;
+    align-items: center;
+    justify-content: space-between;
+    background-color: whitesmoke;
+    width: 100%;
+    min-height: 100%;
+    padding: 10px 25px;
+    margin: -10px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.img1 {
+    float: left;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+    margin-top: 30px;
+}
+
+.nav-links {
+    text-align: center;
+    font-size: clamp(16px, 2vw, 30px);
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+}
+
+.nav-links li {
+    display: inline-block;
+    margin: 0 15px;
+    margin-top: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+}
+
+.btn1 {
+    float: right;
+    margin-top: -4%;
+    margin-right: 70px;
+    padding: 30px 50px 30px 50px;
+    border-radius: 10px;
+    background-color: darkblue;
+    color: blue;
+    background: lightskyblue;
+    border: none;
+}
+
+
+.main1 {
+    float: right;
+    margin-right: clamp(0px, 26vw, 500px);
+    margin-top: clamp(20px, 5vw, 100px);
+    max-width: 100%;
+}
+
+.tagline {
+    text-align: center;
+    font-size: clamp(25px, 3.5vw, 50px);
+    padding-top: clamp(20px, 10vw, 200px);
+    padding-left: clamp(0px, 20vw, 440px);
+    color: black;
+    text-wrap: wrap;
+}
+
+.line2 {
+    text-align: center;
+    font-size: clamp(25px, 3.5vw, 50px);
+    margin-top: -45px;
+    padding-left: clamp(0px, 29vw, 560px);
+}
+
+.tagline2 {
+    text-align: left;
+    font-size: 50px;
+    padding-left: clamp(0px, 30vw, 615px);
+    margin-top: -20px;
+    color: blue;
+    font-weight: 200;
+}
+
+.br {
+    padding-left: clamp(0px, 28vw, 550px);
+}
+
+.tagline3 {
+    text-align: left;
+    font-size: 20px;
+    padding-left: clamp(0px, 32vw, 615px);
+    margin-top: -20px;
+    line-height: 1.3;
+    font-weight: lighter;
+}
+
+.my-btn {
+    float: right;
+    margin-top: 13px;
+    padding: 25px 60px 25px 60px;
+    border-radius: 20px;
+    color: white;
+    background: linear-gradient(to right, blue, lightskyblue);
+    border: none;   
+    margin-right: 11.5%;
+}
